@@ -9,5 +9,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module"
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahela7/TaskSesi234_Mahela.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mahela7/TaskSesi234_Mahela/issues"
+  },
+  "homepage": "https://github.com/mahela7/TaskSesi234_Mahela#readme",
+  "devDependencies": {
+    "mocha": "^11.7.5"
+  }
 }
